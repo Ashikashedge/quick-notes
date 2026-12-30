@@ -73,3 +73,14 @@ npm run dev
 ## Project Status
 
 Phase 1 - Project setup and repository configuration.
+
+## Backend Status
+
+The backend folder and package configuration are ready.
+The Express server will be implemented during the backend development phase.
+
+## Documentation
+
+- [Project Plan](docs/PROJECT_PLAN.md)
+- [API Documentation](docs/API_DOCUMENTATION.md)
+- [Deployment Guide](docs/DEPLOYMENT.md)
