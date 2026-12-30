@@ -1,8 +1,8 @@
 {
-  "name": "backend",
+  "name": "quicknotes-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "QuickNotes Node.js and Express backend API",
+  "main": "src/server.js",
   "directories": {
     "test": "tests"
   },
